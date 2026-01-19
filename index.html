@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <title>To-Do-App</title>
+</head>
+<body>
+  <h1>To-Do-List</h1>
+
+  <div class="container">
+    <div class="controls">
+      <label>Enter a Task</label>
+      <input id="list_id" type="text">
+      <button class="submit" onclick="add_Task()">Submit</button>
+      <button class="clear" onclick="clear_all()">Clear</button>
+      <button id="button_id" onclick="lights()">dark Mode ☀️</button>
+    </div>
+    <div id="out_list"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

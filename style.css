@@ -1,0 +1,121 @@
+.dark-mode {
+  background-color: #1e1919;
+  color: white;
+}
+
+/* General page style */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  /* white background by default */
+  color: #0f3c53;
+  /* dark blue text */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Heading */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Container to separate controls and task list */
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  /* space between left and right */
+  align-items: flex-start;
+}
+
+/* Controls column (input + buttons) */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Labels and input */
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 1rem;
+}
+
+input[type="text"] {
+  padding: 8px 10px;
+  font-size: 1rem;
+  border: 2px solid #0f3c53;
+  border-radius: 5px;
+  width: 250px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin-top: 5px;
+  border: 2px solid #0f3c53;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #808080;
+  /* default gray */
+  color: white;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Submit button style */
+button.submit {
+  border-color: #3cb043;
+  /* green border */
+}
+
+button.submit:hover {
+  background-color: #3cb043;
+}
+
+/* Clear button style */
+button.clear {
+  border-color: #ff0000;
+  /* red border */
+}
+
+button.clear:hover {
+  background-color: #ff0000;
+}
+
+/* Light Mode button */
+#button_id {
+  border-color: #0f3c53;
+  background-color: #808080;
+}
+
+#button_id:hover {
+  background-color: #0f3c53;
+}
+
+/* Task list column */
+#out_list {
+  width: 300px;
+}
+
+/* Each task line */
+#out_list input[type="checkbox"] {
+  transform: scale(1.2);
+  margin-right: 5px;
+}
+
+#out_list button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 1rem;
+}
+
+#out_list button:hover {
+  color: red;
+}
