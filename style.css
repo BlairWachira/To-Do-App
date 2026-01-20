@@ -6,8 +6,7 @@
 /* General page style */
 body {
   font-family: Arial, sans-serif;
-  background-color: #ffffff;
-  /* white background by default */
+  background-color: rgb(221, 213, 213);
   color: #0f3c53;
   /* dark blue text */
   display: flex;
@@ -69,8 +68,7 @@ button {
 
 /* Submit button style */
 button.submit {
-  border-color: #3cb043;
-  /* green border */
+  border: 2px solid #0f3c53;
 }
 
 button.submit:hover {
@@ -79,7 +77,8 @@ button.submit:hover {
 
 /* Clear button style */
 button.clear {
-  border-color: #ff0000;
+
+  border: 2px solid #0f3c53;
   /* red border */
 }
 
@@ -99,7 +98,7 @@ button.clear:hover {
 
 /* Task list column */
 #out_list {
-  width: 300px;
+  width: 250px;
 }
 
 /* Each task line */

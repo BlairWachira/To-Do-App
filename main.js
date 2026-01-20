@@ -1,11 +1,14 @@
 let tasks = []
 function add_Task() {
-  let user_task = document.getElementById("list_id").value;
+  let input = document.getElementById("list_id")
+  let user_task = input.value.trim();
   if (user_task == "") {
     alert("please enter a task")
+    return;
   }
   tasks.push(user_task)
   display_task()
+  input.value = "";
 }
 
 function display_task() {
@@ -30,9 +33,9 @@ function lights() {
   document.body.classList.toggle("dark-mode")
   let button_text = document.getElementById("button_id")
   if (document.body.classList.contains("dark-mode")) {
-    button_text.innerText = "light mode 🌑"
+    button_text.innerText = "light mode ☀️"
   }
   else {
-    button_text.innerText = "dark mode ☀️"
+    button_text.innerText = "dark mode 🌑"
   }
 }
